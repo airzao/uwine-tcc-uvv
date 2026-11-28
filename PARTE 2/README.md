@@ -79,7 +79,7 @@ Cada modelo passa pelo mesmo ciclo:
 - **Acerto por conta no test:** 99,6% dos ESSENTIAL, 96,7% dos VIP e 94,5% dos PRIME.
 - **Erros:** 95,8% dos erros no test são clientes com renda típica de outra conta.
 
-## Conclusões para a gestão
+## Conclusões
 
 - **A renda explica o cliente.** Ela define o gasto, o grupo e a conta. Opinião, região, sexo, estado civil e vinho preferido praticamente não pesam.
 - **Regra das contas:** até cerca de 5 mil reais de renda, ESSENTIAL; de 5 mil a 12,8 mil, VIP; acima disso, PRIME.
@@ -92,9 +92,6 @@ Cada modelo passa pelo mesmo ciclo:
 2. Envie os quatro CSVs desta pasta para os arquivos da sessão.
 3. Use **Ambiente de execução > Executar tudo**. Leva alguns minutos.
 
-## Vídeo
-
-- Parte 2: LINK_DO_VIDEO_DA_PARTE_2
 
 ## Autor
 
